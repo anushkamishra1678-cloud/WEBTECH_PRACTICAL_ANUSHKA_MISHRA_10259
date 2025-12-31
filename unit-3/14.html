@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+    <form onsubmit="return validateForm()">
+        <label for="username">Username (min 5 chars):</label>
+        <input type="text" id="username" oninput="checkLength()">
+        <span id="feedback"></span>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        function validateForm() {
+        let username = document.getElementById('username').value;
+        if (username.length < 5) {
+            alert("Username must be at least 5 characters long.");
+            return false; // Prevent form submission
+        }
+        alert("Form submitted successfully!");
+        return true; // Allow form submission
+        }
+
+        function checkLength() {
+        let username = document.getElementById('username').value;
+        let feedback = document.getElementById('feedback');
+        if (username.length < 5) {
+            feedback.textContent = "Needs more characters.";
+            feedback.style.color = "red";
+        } else {
+            feedback.textContent = "Looks good.";
+            feedback.style.color = "green";
+        }
+        }
+    </script>
+</body>
+</html>

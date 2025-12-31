@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Manipulate Elements</title>
+    </head>
+    <body>
+        <ul id="itemList">
+            <li>Existing item</li>
+        </ul>
+        <button onclick="manipulateElements()">Manipulate List</button>
+        <script>
+            function manipulateElements() {
+                const list = document.getElementById('itemList');
+                // Create and append a new child node
+                const newItem = document.createElement('li');
+                newItem.textContent = 'Newly added item';
+                list.appendChild(newItem);
+
+                // Modify an existing child node
+                list.firstElementChild.textContent = 'Modified existing item';
+
+                // Remove a child node
+                list.removeChild(list.lastChild);
+            }
+        </script>
+    </body>
+</html>

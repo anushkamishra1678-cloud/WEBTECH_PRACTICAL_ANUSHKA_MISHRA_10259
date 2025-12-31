@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>functions</title>
+    </head>
+    <body>
+        <script>
+            function greet(name) {
+                return "Hello, " + name + "!";
+            }
+            const square = function(num) {
+            return num * num;
+            };
+
+            // Invoking functions
+            console.log(greet("Alice"));
+            console.log("Square of 4 is: " + square(4));
+            function scopeDemo() {
+            var varVariable = "I am var (function scope)";
+            let letVariable = "I am let (block scope)";
+            const constVariable = "I am const (block scope)";
+
+            if (true) {
+                var varInside = "I am var inside block";
+                let letInside = "I am let inside block";
+                const constInside = "I am const inside block";
+                console.log(letInside); // Accessible inside the block
+                console.log(constInside); // Accessible inside the block
+            }
+
+            console.log(varInside); // Accessible outside the block (var is function scoped)
+            // console.log(letInside); Error: Not accessible outside the block
+            // console.log(constInside);Error: Not accessible outside the block
+            }
+        scopeDemo();
+        </script>
+    </body>
+</html>

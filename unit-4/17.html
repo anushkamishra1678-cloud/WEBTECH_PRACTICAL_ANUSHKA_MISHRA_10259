@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listeners</title>
+</head>
+<body>
+    <button id="myButton">Click me</button>
+    <script>
+        // Get the element
+        const button = document.getElementById('myButton');
+
+        // Define the function to run on event
+        function handleClick() {
+            alert('Button clicked!');
+        }
+
+        // Add the event listener for a click event
+        button.addEventListener('click', handleClick);
+
+        // To remove the listener later
+        button.removeEventListener('click', handleClick);
+    </script>
+</body>
+</html>

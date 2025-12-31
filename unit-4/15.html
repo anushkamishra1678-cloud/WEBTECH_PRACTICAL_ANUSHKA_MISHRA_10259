@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+    <p id="myParagraph">Original text.</p>
+    <div class="myDiv">Another element.</div>
+    <button onclick="manipulateDOM()">Manipulate</button>
+    <script>
+        function manipulateDOM() {
+            // getElementById() and innerHTML
+            const paragraph = document.getElementById('myParagraph');
+            paragraph.innerHTML = 'Text changed by getElementById() and innerHTML.';
+            // querySelector()
+            const div = document.querySelector('.myDiv');
+            div.innerHTML = 'Text changed by querySelector().';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show/Hide Elements</title>
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="toggleElement">This element will be shown/hidden.</div>
+    <button onclick="toggleVisibility()">Toggle Visibility</button>
+    <script>
+        function toggleVisibility() {
+            const element = document.getElementById('toggleElement');
+            element.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
